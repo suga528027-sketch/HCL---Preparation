@@ -1,0 +1,26 @@
+1. What is REST Assured?
+
+REST Assured is a Java-based open-source library used to automate the testing of REST APIs.
+
+It allows us to send HTTP requests to a server and validate the responses using Java.
+
+Simple example:
+
+Suppose an application has a login API. We want to check whether the API returns a successful response when we provide valid credentials.
+
+REST Assured helps us automate this validation.
+
+2. Why do we need REST Assured?
+
+Consider an application with 100 APIs.
+Manually testing every API using Postman takes time, especially when we need to repeat the same tests after every application update.
+
+REST Assured helps us:
+1. Automate API testing.
+2. Validate HTTP status codes.
+3. Validate response body data.
+4. Verify headers and response time.
+5. Execute multiple test cases automatically.
+6. Integrate API tests with TestNG and Maven.
+
+
